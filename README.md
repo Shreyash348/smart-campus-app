@@ -27,6 +27,39 @@ Java, Android Studio, Android XML, Firebase
 
 - Worked on the 'Integration' module as a Team Member in the AppSprint - Android Application Development Challenge.
 
+## Project Details
+
+| Field | Details |
+|---|---|
+| Project type | College Appathon / College App - Team Member |
+| Platform | Android |
+| Language | Java (42 files) |
+| Package | `com.example.smartcampus` |
+| Min SDK / Target SDK / Compile SDK | 26 / 35 / 36 |
+| Permissions | No sensitive permissions - Firebase-backed app |
+
+## Key Screens / Activities
+
+- Login / Register
+- Student dashboard, Admin dashboard
+- Events (student view + admin management)
+- Study Notes by subject
+- Quizzes: dashboard, attempts, scores & results
+- Feedback submission (student) & responses (admin)
+- Profile
+
+## Highlights
+
+- Worked on the 'Integration' module as Team Member in the AppSprint Android Application Development Challenge
+- Separate admin and student experiences in one codebase
+
+## Screenshots & Activity Pages
+
+![Activity page 1](docs/screenshots/screen-1.png)
+
+Activity-page screenshot(s) from running the app on an emulator.
+
+
 ## Author
 **Shreyash Patil** - Android Developer (Java / Kotlin), B.E. Information Technology student.
 GitHub: [@Shreyash348](https://github.com/Shreyash348) - Email: patilshreyash0701@gmail.com
