@@ -1,0 +1,50 @@
+<resources>
+    <!-- Login Screen -->
+    <string name="app_title">Smart Campus</string>
+    <string name="app_subtitle">Smart School Management</string>
+    <string name="login_as">Login as</string>
+    <string name="role_student">Student</string>
+    <string name="role_teacher">Teacher</string>
+    <string name="hint_email">Enter your email</string>
+    <string name="hint_password">Enter your password</string>
+    <string name="label_email">Email</string>
+    <string name="label_password">Password</string>
+    <string name="btn_login">Login</string>
+    <string name="forgot_password">Forgot Password?</string>
+    <string name="error_invalid_credentials">Invalid email or password. Please try again.</string>
+    <string name="error_empty_fields">Please fill in all fields.</string>
+    
+    <!-- Register Screen -->
+    <string name="register_as">Register as</string>     
+    <string name="register_student">Student</string>
+    <string name="register_teacher">Teacher</string>
+    <string name="register_email">Email</string>
+    <string name="register_password">Password</string>
+    <string name="btn_register">Register</string>
+    <string name="already_have_account">Already have an account? Login</string>
+    <string name="hint_name">Enter your name</string>
+    <string name="hint_confirm_password">Confirm your password</string>
+    <string name="label_name">Name</string>
+
+    <!-- Dashboard -->
+    <string name="app_name">TeacherDash</string>
+    <string name="teacher_name">Mr. Rajesh Kumar</string>
+    <string name="class_info">Class 7-B | Class Teacher</string>
+    <string name="todays_overview">Today\'s Overview</string>
+    <string name="mar_10">Mar 10</string>
+    <string name="present_count">32</string>
+    <string name="present_label">Present</string>
+    <string name="absent_count">3</string>
+    <string name="absent_label">Absent</string>
+    <string name="class_attendance">Class Attendance</string>
+    <string name="attendance_percentage">91%</string>
+    <string name="quick_actions">Quick Actions</string>
+    <string name="quiz">Quiz</string>
+    <string name="attendance">Attendance</string>
+    <string name="events">Events</string>
+    <string name="assignments">Assignments</string>
+    <string name="feedback">Feedback</string>
+    <string name="notes">Notes</string>
+    <string name="top_performers">Top Performers</string>
+
+</resources>

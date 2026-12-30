@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="primaryColor2">#1565C0</color>
+    <color name="primaryColorDark">#0D47A1</color>
+    <color name="backgroundColor2">#FFFFFF</color>
+    <color name="textPrimary2">#212121</color>
+    <color name="surfaceColor2">#F5F5F5</color>
+    <color name="textSecondary2">#9E9E9E</color>
+    <color name="errorColor2">#D32F2F</color>
+    <color name="primaryColorLight">#E3F2FD</color>
+
+    <color name="black">#FF000000</color>
+    <color name="white">#FFFFFFFF</color>
+    <color name="primaryColor">#1A73E8</color> <!-- A more modern blue -->
+    <color name="backgroundColor">#F8F9FA</color>
+    <color name="textPrimary">#202124</color>
+    <color name="surfaceColor">#FFFFFF</color>
+    <color name="textSecondary">#5F6368</color>
+    <color name="errorColor">#D93025</color>
+
+    <!-- Action Colors -->
+    <color name="actionQuiz">#E91E63</color>
+    <color name="actionAttendance">#4285F4</color>
+    <color name="actionEvent">#FBBC04</color>
+    <color name="actionAssignment">#34A853</color>
+    <color name="actionFeedback">#9C27B0</color>
+    <color name="actionNotes">#FF7043</color>
+
+    <color name="presentColor">#34A853</color>
+    <color name="absentColor">#EA4335</color>
+
+    <color name="present_bg">#E8F5E9</color>
+    <color name="present_text">#4CAF50</color>
+    <color name="absent_bg">#FFEBEE</color>
+    <color name="absent_text">#F44336</color>
+    <color name="accent_blue">#E3F2FD</color>
+
+    <!-- Student Dashboard Specific -->
+    <color name="bg_attendance">#E3F2FD</color>
+    <color name="bg_assignments">#FFF3E0</color>
+    <color name="bg_exam">#F3E5F5</color>
+
+    <color name="icon_quiz">#FF80AB</color>
+    <color name="icon_attendance">#64B5F6</color>
+    <color name="icon_events">#FFD54F</color>
+    <color name="icon_assignments">#81C784</color>
+    <color name="icon_feedback">#BA68C8</color>
+    <color name="icon_notes">#FF8A65</color>
+
+    <color name="blue_primary">#2196F3</color>
+    <color name="blue_dark">#1976D2</color>
+    <color name="blue_light">#BBDEFB</color>
+    <color name="correct_green">#4CAF50</color>
+    <color name="wrong_red">#F44336</color>
+    <color name="light_gray">#F5F5F5</color>
+
+    <!-- Note Status Colors -->
+    <color name="statusPendingText">#FBBC05</color> <!-- Yellow/Orange for favorites -->
+    <color name="pendingBackground">#FFF8E1</color>
+
+    <!-- Icon Background Color -->
+    <color name="iconBackground">#F1F3F4</color>
+
+</resources>
